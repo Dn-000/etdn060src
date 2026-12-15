@@ -10,5 +10,7 @@ ADMIN = "tj19860611"
 [[kv_namespaces]]
 binding = "KV"
 id = "009f33194e6646ad90fb82116b1d5049"
-# deploy 2.0
-# deploy kv
+
+[assets]
+directory = "."
+binding = "ASSETS"
