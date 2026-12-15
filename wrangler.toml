@@ -5,6 +5,7 @@ compatibility_flags = ["nodejs_compat"]
 
 [vars]
 ADMIN = "tj19860611"
+HOST = "et.dn060.dpdns.org"
 
 [[kv_namespaces]]
 binding = "KV"
