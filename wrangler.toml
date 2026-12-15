@@ -1,8 +1,7 @@
-name = "etdn060w"
-main = "_worker.js"
+name = "etdn060p4"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
 compatibility_flags = ["nodejs_compat"]
-keep_vars = true
 
 [vars]
 ADMIN = "tj19860611"
@@ -10,6 +9,3 @@ ADMIN = "tj19860611"
 [[kv_namespaces]]
 binding = "KV"
 id = "009f33194e6646ad90fb82116b1d5049"
-
-[observability]
-enabled = true
